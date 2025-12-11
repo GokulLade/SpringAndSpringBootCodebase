@@ -43,7 +43,7 @@ public class Faculty {
 	@NonNull
 	private String subject;
 
-	@ManyToMany(targetEntity = Student.class, cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+	@ManyToMany(targetEntity = Student.class, cascade = CascadeType.ALL, fetch = FetchType.EAGER)
 	@JoinTable(name = "JPA_MTM_F_S", joinColumns = @JoinColumn(name = "FACULTY_ID", referencedColumnName = "fid"), inverseJoinColumns = @JoinColumn(name = "STUDENT_ID", referencedColumnName = "sid"))
 	private Set<Student> students = new HashSet<>();
 

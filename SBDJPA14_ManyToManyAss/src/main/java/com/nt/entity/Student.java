@@ -41,7 +41,7 @@ public class Student {
 	@NonNull
 	private String course;
 
-	@ManyToMany(targetEntity = Faculty.class, cascade = CascadeType.ALL, fetch = FetchType.LAZY, mappedBy = "students")
+	@ManyToMany(targetEntity = Faculty.class, cascade = CascadeType.ALL, fetch = FetchType.EAGER, mappedBy = "students")
 	private Set<Faculty> faculties = new HashSet<Faculty>();
 
 	@Override

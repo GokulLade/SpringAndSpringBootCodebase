@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.nt</groupId>
-	<artifactId>SBDJPA09_PLSQLProcedure-Oracle</artifactId>
+	<artifactId>SBDJPA10_PLSQLProcedure-Oracle</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>SBDJPA09_PLSQLProcedure-Oracle</name>
+	<name>SBDJPA10_PLSQLProcedure-Oracle</name>
 	<description>Working LOBs</description>
 	<url/>
 	<licenses>

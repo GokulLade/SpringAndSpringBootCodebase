@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.nt</groupId>
-	<artifactId>S_SpringBootProject04LayeredApplicationMiniProject</artifactId>
+	<artifactId>SB09_MiniProjectProfiles-PropertiesFile</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>S_SpringBootProject04LayeredApplicationMiniProject</name>
+	<name>SB09_MiniProjectProfiles-PropertiesFile</name>
 	<description>Spring Boot Mini Project</description>
 	<url/>
 	<licenses>

@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.nt</groupId>
-	<artifactId>SBDJPA12_OneToManyBiDirectionalAss</artifactId>
+	<artifactId>SBDJPA13_OneToManyBiDirectional-Joins</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>SBDJPA12_OneToManyBiDirectionalAss</name>
+	<name>SBDJPA13_OneToManyBiDirectional-Joins</name>
 	<description>Demo</description>
 	<url/>
 	<licenses>

@@ -3,11 +3,11 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>com.nt</groupId>
-  <artifactId>N_IOCProjectInternationalizationWithPropertiesfileUsingMaven</artifactId>
+  <artifactId>S14_IOCProjectInternationalizationWithPropertiesfileUsingMaven</artifactId>
   <version>0.0.1-SNAPSHOT</version>
   <packaging>jar</packaging>
 
-  <name>N_IOCProjectInternationalizationWithPropertiesfileUsingMaven</name>
+  <name>S14_IOCProjectInternationalizationWithPropertiesfileUsingMaven</name>
   <url>http://maven.apache.org</url>
 
   <properties>

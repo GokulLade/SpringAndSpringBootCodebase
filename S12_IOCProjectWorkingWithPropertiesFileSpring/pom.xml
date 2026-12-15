@@ -3,11 +3,11 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>com.nt</groupId>
-  <artifactId>L_IOCProjectWorkingWithPropertiesFileSpring</artifactId>
+  <artifactId>S12_IOCProjectWorkingWithPropertiesFileSpring</artifactId>
   <version>0.0.1-SNAPSHOT</version>
   <packaging>jar</packaging>
 
-  <name>L_IOCProjectWorkingWithPropertiesFileSpring</name>
+  <name>S12_IOCProjectWorkingWithPropertiesFileSpring</name>
   <url>http://maven.apache.org</url>
 
   <properties>

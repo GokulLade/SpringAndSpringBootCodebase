@@ -3,11 +3,11 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>com.nt</groupId>
-  <artifactId>H_IOCProjectStrategyDesignPatternWithSpringAndMaven01</artifactId>
+  <artifactId>S08_IOCProjectStrategyDesignPatternWithSpringAndMaven01</artifactId>
   <version>0.0.1-SNAPSHOT</version>
   <packaging>jar</packaging>
 
-  <name>H_IOCProjectStrategyDesignPatternWithSpringAndMaven01</name>
+  <name>S08_IOCProjectStrategyDesignPatternWithSpringAndMaven01</name>
   <url>http://maven.apache.org</url>
 
   <properties>

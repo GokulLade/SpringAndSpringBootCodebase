@@ -20,6 +20,7 @@ public class SeasonFinderController {
 	}
 	
 	@RequestMapping("/season")
+//	@RequestMapping("/")
 	public String getSeasonName(Map<String,Object> map) {
 		
 		String season = seasonFinderService.getSeason();

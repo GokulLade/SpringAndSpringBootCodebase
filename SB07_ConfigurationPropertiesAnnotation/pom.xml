@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.nt</groupId>
-	<artifactId>V_SpringBootProject07ConfigurationPropertiesAnnotation</artifactId>
+	<artifactId>SB07_ConfigurationPropertiesAnnotation</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>V_SpringBootProject07ConfigurationPropertiesAnnotation</name>
+	<name>SB07_ConfigurationPropertiesAnnotation</name>
 	<description>Demo Project</description>
 	<url/>
 	<licenses>

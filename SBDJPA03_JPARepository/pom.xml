@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.nt</groupId>
-	<artifactId>SBDJPA02_PagingAndSortingRepository</artifactId>
+	<artifactId>SBDJPA03_JPARepository</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>SBDJPA02_PagingAndSortingRepository</name>
+	<name>SBDJPA03_JPARepository</name>
 	<description>Demo Project</description>
 	<url/>
 	<licenses>

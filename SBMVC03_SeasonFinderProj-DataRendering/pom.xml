@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.nt</groupId>
-	<artifactId>SBMVC03_SessionFinderProj-DataRendering</artifactId>
+	<artifactId>SBMVC03_SeasonFinderProj-DataRendering</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<packaging>war</packaging>
-	<name>SBMVC03_SessionFinderProj-DataRendering</name>
+	<name>SBMVC03_SeasonFinderProj-DataRendering</name>
 	<description>MVC App</description>
 	<url/>
 	<licenses>

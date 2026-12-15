@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.nt</groupId>
-	<artifactId>Q_SpringBootProjectDependencyInjectionAssingment01</artifactId>
+	<artifactId>SB02_DependencyInjectionAssingment</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>Q_SpringBootProjectDependencyInjectionAssingment01</name>
+	<name>SB02_DependencyInjectionAssingment</name>
 	<description>Simple project to learn Spring boot dependency management</description>
 	<url/>
 	<licenses>

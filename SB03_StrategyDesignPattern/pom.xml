@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.nt</groupId>
-	<artifactId>R_SpringBootProject03StrategyDesignPattern</artifactId>
+	<artifactId>SB03_StrategyDesignPattern</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>R_SpringBootProject03StrategyDesignPattern</name>
+	<name>SB03_StrategyDesignPattern</name>
 	<description>Simple project to learn Spring boot dependency management</description>
 	<url/>
 	<licenses>

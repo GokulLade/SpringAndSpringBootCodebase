@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.nt</groupId>
-	<artifactId>U_SpringBootProject06ValueAnnotationSPEL</artifactId>
+	<artifactId>SB06_ValueAnnotationSPEL</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>U_SpringBootProject06ValueAnnotationSPEL</name>
+	<name>SB06_ValueAnnotationSPEL</name>
 	<description>Spring Boot Mini Project</description>
 	<url/>
 	<licenses>

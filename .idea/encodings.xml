@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/S08_IOCProjectStrategyDesignPatternWithSpringAndMaven01/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/S09_IOCProjectStrategyDesignPatternWithSpringAndMaven02/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/S12_IOCProjectWorkingWithPropertiesFileSpring/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/S14_IOCProjectInternationalizationWithPropertiesfileUsingMaven/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/S15_IOCProjectSpringBeanLifeCycle/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/SBMVC01_FirstApp-ShowingHomePage/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/SBMVC02_DataRendering/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/SBMVC03_SeasonFinderProj-DataRendering/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/SBMVC04_DataRendering_Diff_Ways/src/main/java" charset="UTF-8" />
+  </component>
+</project>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="SBMVC03_SessionFinderProj-DataRendering" />
+        <module name="SBMVC02_DataRendering" />
+        <module name="SBMVC03_SeasonFinderProj-DataRendering" />
+        <module name="SBMVC01_FirstApp-ShowingHomePage" />
+      </profile>
+      <profile name="Annotation profile for SBMVC04_DataRendering_Diff_Ways" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+        </processorPath>
+        <module name="SBMVC04_DataRendering_Diff_Ways" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="S08_IOCProjectStrategyDesignPatternWithSpringAndMaven01" target="1.8" />
+      <module name="S09_IOCProjectStrategyDesignPatternWithSpringAndMaven02" target="1.8" />
+      <module name="S12_IOCProjectWorkingWithPropertiesFileSpring" target="1.8" />
+      <module name="S14_IOCProjectInternationalizationWithPropertiesfileUsingMaven" target="1.8" />
+      <module name="S15_IOCProjectSpringBeanLifeCycle" target="1.8" />
+      <module name="SB01_DependencyInjection" target="17" />
+      <module name="SB02_DependencyInjectionAssingment" target="17" />
+      <module name="SB03_StrategyDesignPattern" target="17" />
+      <module name="SB04_LayeredApplicationMiniProject" target="17" />
+      <module name="SB05_MiniProjUsingDBOracleMysqlPostgreSql" target="17" />
+      <module name="SB06_ValueAnnotationSPEL" target="17" />
+      <module name="SB07_ConfigurationPropertiesAnnotation" target="17" />
+      <module name="SB08_YMLPropertiesFile" target="17" />
+      <module name="SB09_MiniProjectProfiles-PropertiesFile" target="17" />
+      <module name="SB10_MiniProjectProfiles-MultipleYMLFile" target="17" />
+      <module name="SB11_MiniProjectProfiles-SingleYMLfile" target="17" />
+      <module name="SB12_MiniProjectProfiles-Runners" target="17" />
+      <module name="SB13_SpringBootRunners" target="17" />
+      <module name="SB14_MiniProject-Debugging" target="17" />
+      <module name="SBDJPA01_CrurdRepository" target="17" />
+      <module name="SBDJPA02_PagingAndSortingRepository" target="17" />
+      <module name="SBDJPA03_JPARepository" target="17" />
+      <module name="SBDJPA04_CustomFinderMethods" target="17" />
+      <module name="SBDJPA05_CustomQueryMethods" target="17" />
+      <module name="SBDJPA06_VersioningTimeStamping" target="17" />
+      <module name="SBDJPA07_DateAndTime_JODA_API" target="17" />
+      <module name="SBDJPA08_WorkingWithLOBs" target="17" />
+      <module name="SBDJPA09_PLSQLProcedure-MySQL" target="17" />
+      <module name="SBDJPA10_PLSQLProcedure-Oracle" target="17" />
+      <module name="SBDJPA11_PLSQLProcedure_Auth-Oracle" target="17" />
+      <module name="SBDJPA12_OneToManyBiDirectionalAss" target="17" />
+      <module name="SBDJPA13_OneToManyBiDirectional-Joins" target="17" />
+      <module name="SBDJPA14_ManyToManyAss" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="SB01_DependencyInjection" options="-parameters" />
+      <module name="SB02_DependencyInjectionAssingment" options="-parameters" />
+      <module name="SB03_StrategyDesignPattern" options="-parameters" />
+      <module name="SB04_LayeredApplicationMiniProject" options="-parameters" />
+      <module name="SB05_MiniProjUsingDBOracleMysqlPostgreSql" options="-parameters" />
+      <module name="SB06_ValueAnnotationSPEL" options="-parameters" />
+      <module name="SB07_ConfigurationPropertiesAnnotation" options="-parameters" />
+      <module name="SB08_YMLPropertiesFile" options="-parameters" />
+      <module name="SB09_MiniProjectProfiles-PropertiesFile" options="-parameters" />
+      <module name="SB10_MiniProjectProfiles-MultipleYMLFile" options="-parameters" />
+      <module name="SB11_MiniProjectProfiles-SingleYMLfile" options="-parameters" />
+      <module name="SB12_MiniProjectProfiles-Runners" options="-parameters" />
+      <module name="SB13_SpringBootRunners" options="-parameters" />
+      <module name="SB14_MiniProject-Debugging" options="-parameters" />
+      <module name="SBDJPA01_CrurdRepository" options="-parameters" />
+      <module name="SBDJPA02_PagingAndSortingRepository" options="-parameters" />
+      <module name="SBDJPA03_JPARepository" options="-parameters" />
+      <module name="SBDJPA04_CustomFinderMethods" options="-parameters" />
+      <module name="SBDJPA05_CustomQueryMethods" options="-parameters" />
+      <module name="SBDJPA06_VersioningTimeStamping" options="-parameters" />
+      <module name="SBDJPA07_DateAndTime_JODA_API" options="-parameters" />
+      <module name="SBDJPA08_WorkingWithLOBs" options="-parameters" />
+      <module name="SBDJPA09_PLSQLProcedure-MySQL" options="-parameters" />
+      <module name="SBDJPA10_PLSQLProcedure-Oracle" options="-parameters" />
+      <module name="SBDJPA11_PLSQLProcedure_Auth-Oracle" options="-parameters" />
+      <module name="SBDJPA12_OneToManyBiDirectionalAss" options="-parameters" />
+      <module name="SBDJPA13_OneToManyBiDirectional-Joins" options="-parameters" />
+      <module name="SBDJPA14_ManyToManyAss" options="-parameters" />
+      <module name="SBMVC01_FirstApp-ShowingHomePage" options="-parameters" />
+      <module name="SBMVC02_DataRendering" options="-parameters" />
+      <module name="SBMVC03_SeasonFinderProj-DataRendering" options="-parameters" />
+      <module name="SBMVC03_SessionFinderProj-DataRendering" options="-parameters" />
+      <module name="SBMVC04_DataRendering_Diff_Ways" options="-parameters" />
+    </option>
+  </component>
+</project>

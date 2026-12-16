@@ -18,8 +18,18 @@
         <outputRelativeToContentRoot value="true" />
         <processorPath useClasspath="false">
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
         </processorPath>
         <module name="SBMVC04_DataRendering_Diff_Ways" />
+      </profile>
+      <profile name="Annotation profile for SBMVC05_Form-DataBinding" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+        </processorPath>
+        <module name="SBMVC05_Form-DataBinding" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
@@ -93,6 +103,7 @@
       <module name="SBMVC03_SeasonFinderProj-DataRendering" options="-parameters" />
       <module name="SBMVC03_SessionFinderProj-DataRendering" options="-parameters" />
       <module name="SBMVC04_DataRendering_Diff_Ways" options="-parameters" />
+      <module name="SBMVC05_Form-DataBinding" options="-parameters" />
     </option>
   </component>
 </project>
